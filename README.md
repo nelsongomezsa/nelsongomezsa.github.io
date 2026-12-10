@@ -2,7 +2,7 @@
 
 **Mi web personal: [nelsongomezsa.github.io](https://nelsongomezsa.github.io)**
 
-Desarrollo de software y datos · Java, TypeScript y SQL · Buscando prácticas en IT en Madrid desde febrero de 2027.
+Desarrollo de software y ciberseguridad · Java, TypeScript y SQL · Buscando prácticas en IT en Madrid.
 
 ![Captura de la web](og-image-v4.png)
 
