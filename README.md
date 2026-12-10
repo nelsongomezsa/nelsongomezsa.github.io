@@ -4,7 +4,7 @@
 
 Desarrollo de software y ciberseguridad · Java, TypeScript y SQL · Buscando prácticas en IT en Madrid.
 
-![Captura de la web](og-image-v4.png)
+![Captura de la web](og-image-v5.png)
 
 ## Qué es
 
